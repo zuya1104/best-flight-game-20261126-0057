@@ -1,0 +1,1 @@
+{"description":"Aurora Courier — a fjord mail run at dusk. A make.fun flight game entry.","engines":{"node":">=22.18"},"keywords":["flight-game","canvas","make.fun"],"license":"MIT","name":"aurora-courier","private":true,"scripts":{"handin":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}

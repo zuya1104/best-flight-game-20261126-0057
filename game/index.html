@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Aurora Courier — a bush pilot's mail run down a Norwegian fjord at dusk. Thread the aurora rings, land the strip.">
+<meta name="theme-color" content="#1b1440">
+<link rel="icon" href="data:,">
+<title>Aurora Courier — Fjord Run</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #120a24;
+    height: 100%;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+  }
+  #game {
+    display: block;
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    background: #1b1440;
+    cursor: crosshair;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.6);
+  }
+  #fallback {
+    position: fixed;
+    left: 50%;
+    bottom: 12px;
+    transform: translateX(-50%);
+    color: #8f86ad;
+    font: 13px monospace, sans-serif;
+    letter-spacing: 0.04em;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800" aria-label="Aurora Courier flight game"></canvas>
+<div id="fallback">Aurora Courier — a fjord mail run at dusk. Arrows fly, W/S throttle, F flaps, R restart, M mute.</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
